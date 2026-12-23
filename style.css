@@ -1,0 +1,50 @@
+body {
+    background-color: #f0f0f0;
+    background-image: url("Gallery/space_bg.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1 {
+    color: #00607a; text-align:center
+}
+
+h2 {
+    color: #0582CA; text-shadow: -2px 2px #00406C, -3.5px 3.5px 4px #003152; text-align:center; font-family: Trebuchet MS, sans-serif; font-size: 30px; text-align: left; max-width:800px; margin-top:50px; margin-right:auto ;margin-bottom:0; margin-left:auto
+}
+
+p {
+    color: #ebebeb; text-align:center; font-family: Trebuchet MS, sans-serif; font-size: 22px; text-align: left; max-width:800px; margin-top:40px; margin-right:auto ;margin-bottom:0; margin-left:auto
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background-image: linear-gradient(to right, #04669F, #DD7703);
+    margin-top: 15px;
+    margin-bottom: 20px;
+    width: 65%;
+}
+
+
+nav {
+    float: left;
+    position: fixed;
+    top: 25%;
+    left: 0;
+    background: transparent;
+    flex-direction: column;
+}
+
+.nav-link {
+    text-decoration: none;
+    margin: 30px 25px;
+    font-size: 15px;
+    font-family: Trebuchet MS, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    color: #068DDB;
+    text-shadow: -2px 2px #00406C, -3.5px 3.5px 4px #003152;
+}
