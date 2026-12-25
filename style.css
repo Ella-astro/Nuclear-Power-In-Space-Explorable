@@ -10,7 +10,29 @@ h1 {
 }
 
 h2 {
-    color: #0582CA; text-shadow: -2px 2px #00406C, -3.5px 3.5px 4px #003152; text-align:center; font-family: Trebuchet MS, sans-serif; font-size: 30px; text-align: left; max-width:800px; margin-top:60px; margin-right:auto ;margin-bottom:0; margin-left:auto
+    color: #0582CA;
+    text-shadow: -2px 2px #00406C, -3.5px 3.5px 4px #003152;
+    text-align:center;
+    font-family: Trebuchet MS, sans-serif;
+    font-size: 30px;
+    text-align: left;
+    max-width:800px;
+    margin-top:60px;
+    margin-right:auto; 
+    margin-bottom:0;
+    margin-left:auto
+}
+
+h3 {
+    color: #B6DDF7;
+    font-family: Trebuchet MS, sans-serif;
+    font-style: bold;
+    font-size: 26px;
+    text-align: left;
+    max-width:800px;
+    margin-top:30px;
+    margin-right:auto; 
+    margin-left:auto
 }
 
 p {
@@ -47,11 +69,48 @@ hr {
     border-radius: 5px;
 }
 
+b {
+    color:#B6DDF7;
+}
+
+a {
+    color: #666;
+    text-decoration: none;
+}
+
+
 geometry-viewer {
     width: 600px;
     height: 400px;
     margin: auto
 }
+
+/* Footnotes */
+
+.littlefoot {
+    --button-background-color: #666;
+    --button-active-background-color: #00406c;
+    --button-margin: 5px;
+
+    --popover-background-color: #171717;
+    --popover-text-color: #111;
+    --popover-border-radius: 0.5rem;
+    --popover-width: 20em;
+    --popover-font-size: 18px;
+}
+
+.littlefoot__content p {
+    color: #ebebeb;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.littlefoot__content p.source {
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Sidebar */
 
 nav {
     float: left;
