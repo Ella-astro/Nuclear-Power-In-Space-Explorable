@@ -36,6 +36,8 @@
         <section id="Theory">
             <h2>The Machine</h2>
             <hr>
+        </section>
+
             <h2>The Mechanism</h2>
             <hr>
 
@@ -49,22 +51,34 @@
 
             <h3>Mission Roadmap</h3>
             
-            <img src="Gallery/mission-roadmap.svg" alt="Mission Roadmap" width="70%" usemap="#mission-roadmap" style="display: block; margin: 0 auto;">
+            <img src="Gallery/mission-roadmap.svg" alt="Mission Roadmap" usemap="#mission-roadmap" style="display: block; width: 70%; height: auto; margin: 0 auto;">
             
             <map name="mission-roadmap">
-            <area shape="rect" coords="10688,1581,14618,4643" href="#cassini" alt="Cassini-Huygens Probe" title="Cassini-Huygens Probe">
-            <area shape="rect" coords="1534,4568,4494,9024" href="#perseverance" alt="Perseverance Rover" title="Perseverance Rover">
-            <area shape="rect" coords="4817,7605,7752,11364" href="#curiosity" alt="Curiosity Rover" title="Curiosity Rover">
-            <area shape="rect" coords="12628,8526,17055,11140" href="#dragonfly" alt="Dragonfly" title="Dragonfly">
-            <area shape="rect" coords="18224,4269,21334,8651" href="#voyager" alt="Voyager 1 &amp; 2" title="Voyager Mission 1 &amp; 2">
+                <area id="open" target="_blank" alt="Perseverance Rover" title="Perseverance Rover" coords="1596,4693,4405,8945" shape="rect">
+                <area target="_blank" alt="Curiosity Rover" href="https://www.nasa.gov/" title="Curiosity Rover" coords="4880,7699,7689,11337" shape="rect">
+                <area target="_blank" alt="Dragonfly" href="https://www.nasa.gov/" title="Dragonfly" coords="12714,8589,16948,11021" shape="rect">
+                <area target="_blank" alt="Cassini Probe" href="https://www.nasa.gov/" title="Cassini Probe" coords="10736,1628,14653,4594" shape="rect">
+                <area target="_blank" alt="Voyager 1 &amp; 2" href="https://www.nasa.gov/" title="Voyager 1 &amp; 2" coords="18293,4298,21261,8549" shape="rect">
+                <area target="_blank" alt="Mars" href="https://www.nasa.gov/" title="Mars" coords="6186,5840,876" shape="circle">
+                <area target="_blank" alt="Earth" href="https://www.nasa.gov/" title="Earth" coords="1774,1964,714" shape="circle">
+                <area target="_blank" alt="Saturn" href="https://www.nasa.gov/" title="Saturn" coords="13347,7541,14495,7442,14890,6710,15642,6651,16473,6354,14970,6038,14198,5326,13110,5346,12516,5998,10874,6354,12002,6671,12358,6611" shape="poly">
             </map>
+
+            <!--Mission Roadmap popovers-->
+            <div class="modal-container" id="modal_container">
+                <div class="modal">
+                    <h3>Perseverance Rover</h3>
+                    <p>Mission info</p>
+                    <p class="source">Source: NASA</p>
+                    <button id="close">Close</button>
+                </div>
+            </div>
 
             <h2>A Radiant Future</h2>
             <hr>
             <h2>Sources & Acknowledgments</h2>
             <hr>
             <p>This explorable webpage was created for the Explorables program by Hack Club. Its purpose is educational and for entertainment only. All the content was written by the accredited author and the sources of all the assets used are cited accordingly below.<br><br>⨁ <i>Made by Ella.</i></p><hr class="hr-ending">
-        </section>
         <div class="footnotes">
             <ol>
                 <li class="footnote" id="fn:1">
@@ -74,8 +88,8 @@
             </ol>
         </div>
 
-
+        <script src="https://unpkg.com/image-map-resizer@1.0.10/js/imageMapResizer.min.js"></script>
         <script src="https://unpkg.com/littlefoot/dist/littlefoot.js"></script>
-        <script>littlefoot.littlefoot()</script>   
+        <script src="script.js"></script>
     </body>
 </html>
